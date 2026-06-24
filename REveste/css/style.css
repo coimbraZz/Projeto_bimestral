@@ -1,0 +1,629 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#f7f3ec;
+    color:#3b2a1c;
+    line-height:1.6;
+}
+
+:root{
+
+    --marrom:#4b2e1f;
+    --marrom-claro:#6d4c41;
+    --bege:#f7f3ec;
+    --dourado:#c49b63;
+    --branco:#ffffff;
+    --cinza:#666;
+    --sombra:0 10px 20px rgba(0,0,0,.1);
+
+}
+
+
+header{
+
+    background:var(--marrom);
+    color:white;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 8%;
+
+    position:sticky;
+    top:0;
+
+    z-index:999;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+
+}
+
+.logo h1{
+
+    font-size:2rem;
+
+}
+
+.logo span{
+
+    color:var(--dourado);
+
+}
+
+.logo p{
+
+    font-size:.9rem;
+    color:#ddd;
+
+}
+
+nav ul{
+
+    display:flex;
+    list-style:none;
+    gap:30px;
+
+}
+
+nav a{
+
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+    font-weight:500;
+
+}
+
+nav a:hover{
+
+    color:var(--dourado);
+
+}
+
+.ativo{
+
+    color:var(--dourado);
+
+}
+
+
+.banner{
+
+    height:85vh;
+
+    background:
+        linear-gradient(rgba(0,0,0,.55),
+        rgba(0,0,0,.55)),
+        url("../imagens/banner.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+
+}
+
+.banner-texto{
+    
+    max-width:700px;
+
+}
+
+.banner h2{
+
+    font-size:3.5rem;
+    margin-bottom:20px;
+
+}
+
+.banner p{
+
+    font-size:1.2rem;
+    margin-bottom:30px;
+
+}
+
+
+.btn{
+
+    background:var(--dourado);
+    color:white;
+
+    text-decoration:none;
+
+    padding:15px 35px;
+
+    border-radius:30px;
+
+    transition:.3s;
+
+    display:inline-block;
+
+    font-weight:bold;
+
+}
+
+.btn:hover{
+
+    background:var(--marrom);
+
+    transform:translateY(-3px);
+
+}
+
+.btn-card{
+
+    display:inline-block;
+
+    margin-top:15px;
+
+    background:var(--marrom);
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:10px 20px;
+
+    border-radius:8px;
+
+    transition:.3s;
+
+}
+
+.btn-card:hover{
+
+    background:var(--dourado);
+
+}
+
+
+section h2{
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+    font-size:2.2rem;
+
+    color:var(--marrom);
+
+}
+
+
+.destaques{
+
+    padding:80px 8%;
+
+}
+
+.cards-destaques{
+
+    display:flex;
+
+    gap:30px;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+}
+
+.card{
+
+    background:white;
+
+    width:320px;
+
+    padding:35px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+    box-shadow:var(--sombra);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.card i{
+
+    font-size:45px;
+
+    color:var(--dourado);
+
+    margin-bottom:20px;
+
+}
+
+.card h3{
+
+    margin-bottom:15px;
+
+}
+
+
+.produtos-home{
+
+    padding:80px 8%;
+
+}
+
+.grid-produtos{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+}
+
+.produto{
+
+    background:white;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:var(--sombra);
+
+    transition:.3s;
+
+}
+
+.produto:hover{
+
+    transform:scale(1.03);
+
+}
+
+.produto img{
+
+    width:100%;
+
+    height:280px;
+
+    object-fit:cover;
+
+}
+
+.produto h3{
+
+    margin:20px;
+
+}
+
+.produto p{
+
+    margin:0 20px;
+
+    color:var(--cinza);
+
+}
+
+.produto span{
+
+    display:block;
+
+    margin:20px;
+
+    color:var(--marrom);
+
+    font-size:1.3rem;
+
+    font-weight:bold;
+
+}
+
+.produto .btn-card{
+
+    margin:20px;
+
+}
+
+
+.frase{
+
+    background:var(--marrom);
+
+    color:white;
+
+    padding:90px 20px;
+
+    text-align:center;
+
+}
+
+.frase h2{
+
+    color:white;
+
+    font-size:2rem;
+
+}
+
+
+footer{
+
+    background:#2a1b12;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:space-around;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:20px;
+
+    padding:35px;
+
+}
+
+footer h3{
+
+    color:var(--dourado);
+
+}
+
+.redes{
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+.redes a{
+
+    color:white;
+
+    font-size:24px;
+
+    transition:.3s;
+
+}
+
+.redes a:hover{
+
+    color:var(--dourado);
+
+    transform:scale(1.2);
+
+}
+
+form{
+
+    width:90%;
+    max-width:700px;
+
+    margin:auto;
+
+    display:flex;
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+input,
+select,
+textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+}
+
+textarea{
+
+    resize:none;
+
+    height:180px;
+
+}
+
+button{
+
+    background:var(--marrom);
+
+    color:white;
+
+    border:none;
+
+    padding:15px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    font-size:16px;
+
+}
+
+button:hover{
+
+    background:var(--dourado);
+
+}
+
+table{
+
+    width:90%;
+
+    margin:auto;
+
+    border-collapse:collapse;
+
+    background:white;
+
+    box-shadow:var(--sombra);
+
+}
+
+table th{
+
+    background:var(--marrom);
+
+    color:white;
+
+    padding:15px;
+
+}
+
+table td{
+
+    padding:15px;
+
+    border-bottom:1px solid #ddd;
+
+    text-align:center;
+
+}
+
+#topo{
+
+    position:fixed;
+
+    bottom:25px;
+
+    right:25px;
+
+    background:var(--marrom);
+
+    color:white;
+
+    width:50px;
+
+    height:50px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#topo:hover{
+
+    background:var(--dourado);
+
+}
+
+@media(max-width:900px){
+
+header{
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+nav ul{
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+}
+
+.banner{
+
+    height:70vh;
+
+}
+
+.banner h2{
+
+    font-size:2.5rem;
+
+}
+
+.cards-destaques{
+
+    flex-direction:column;
+    align-items:center;
+
+}
+
+footer{
+
+    flex-direction:column;
+    text-align:center;
+
+}
+
+}
+
+@media(max-width:600px){
+
+.banner h2{
+
+    font-size:2rem;
+
+}
+
+.banner p{
+
+    font-size:1rem;
+
+}
+
+.logo h1{
+
+    font-size:1.6rem;
+
+}
+
+section{
+
+    padding:50px 20px;
+
+}
+
+.oculto {
+    display: none !important;
+}
+
+}
